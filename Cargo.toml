@@ -9,15 +9,15 @@ license = "MIT"
 name = "mq-mcp"
 readme = "README.md"
 repository = "https://github.com/harehare/mq-mcp"
-version = "0.3.1"
+version = "0.3.2"
 
 [dependencies]
 axum = {version = "0.8", default-features = false, features = ["http1", "tokio"]}
 clap = {version = "4.6", features = ["derive", "env"]}
 miette = {version = "7.6.0", features = ["fancy"]}
-mq-hir = "0.11.1"
-mq-lang = "0.11.1"
-mq-markdown = "0.11.1"
+mq-hir = "0.12.0"
+mq-lang = "0.12.0"
+mq-markdown = "0.12.0"
 rmcp = {version = "3.4.0", features = ["server", "transport-streamable-http-server"]}
 serde = {version = "1.0", features = ["derive"]}
 serde_json = {version = "1.0"}
